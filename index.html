@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chris Shi</title>
+  <style>
+    img {
+        width : 400px; 
+    }
+    /* margin 0 auto means 0
+    margin on top and bottom, the auto splits
+    left and right. body is a box, so setting it's width to 400px
+    makes it's center no longer the screen center */
+    body{
+      /* display grid: the default is the browser, which does something at the top left
+      grid, left alone, is a single column with one item per row */
+      display : grid; 
+      grid-template-columns: 1fr 400px 1fr;
+      min-height: 100vh;
+      place-content: center;
+      margin: 0 auto;
+    }
+    .left{
+      place-content: center;
+      margin: 0 auto;
+    }
+
+    .right{
+      place-content: center;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="left">
+    <p><a href = "https://x.com/chrishongyishi"> X (twitter) </a></p>
+    <p><a href = "https://openreview.net/profile?id=~Chris_Shi1"> OpenReview </a></p>
+    <p><a href = "https://github.com/czhs"> GitHub </a></p>
+    <p><a href = "https://substack.com/@chrisshi1"> Substack </a></p>
+    <p><a href = "https://orcid.org/0009-0002-4153-698X"> ORCID </a></p>
+    <p><a href = "https://www.linkedin.com/in/chris-h-shi/"> linkedin </a></p>
+
+    
+
+  </div>
+  <div class="center">
+    <img src="me.jpeg" alt="this is me. photo credits Anderson Chung">
+    <p>Chris Shi (aka Hongyi 弘毅)</p>
+    <!-- I often feel that I am just restarting. -->
+    <p>Hi, this is my personal website. Recently I've been thinking about (human) learning, and what it means to <a href = "https://jasmi.news/p/2026-advice">stay small</a>. It's gonna take a bit longer to build it all, this time around. <br> Come back another time?</p>
+    <p>Contact: chrisshi [at] andrew [dot] cmu [dot] edu</p>
+    <p> <a href="https://czhs.github.io/"> archive</a></p>
+    <!-- I should eventually link my socials, books, projects, and writing -->
+    <!-- div creates a box inside body, they can be labeled as a class
+    they are invisible until we style it. we do this with .name -->
+    <p><a href = "https://xkcd.com/3338/"> xkcd 3338</a></p>
+  </div>
+  <div class="right">
+    <p><a href = "https://czhs.github.io/books"> Books </a></p>
+    <p><a href = "https://czhs.github.io/webring"> Webring </a></p>
+    <p><a href = "writing.html"> Writing </a></p>
+  </div>
+
+
+</body>
+</html>
