@@ -16,7 +16,7 @@
       /* display grid: the default is the browser, which does something at the top left
       grid, left alone, is a single column with one item per row */
       display : grid; 
-      grid-template-columns: 1fr 400px 1fr;
+      grid-template-columns: 1fr 1fr 1fr;
       min-height: 100vh;
       place-content: center;
       margin: 0 auto;
@@ -29,6 +29,11 @@
     .right{
       place-content: center;
       margin: 0 auto;
+    }
+    .center{
+        align-self: center;
+        justify-self: center;
+      width: 400px;
     }
   </style>
 </head>
@@ -48,7 +53,11 @@
     <img src="me.jpeg" alt="this is me. photo credits Anderson Chung">
     <p>Chris Shi (aka Hongyi 弘毅)</p>
     <!-- I often feel that I am just restarting. -->
-    <p>Hi, this is my personal website. Recently I've been thinking about (human) learning, and what it means to <a href = "https://jasmi.news/p/2026-advice">stay small</a>. It's gonna take a bit longer to build it all, this time around. <br> Come back another time?</p>
+    <!-- Recently I've been thinking about (human) learning, and what it means to <a href = "https://jasmi.news/p/2026-advice">stay small</a>.  -->
+    <!-- It's gonna take a bit longer to build it all, this time around. -->
+    <!--      <br> Come back another time?</p> -->
+    <p>Hi, this is my personal website. 
+
     <p>Contact: chrisshi [at] andrew [dot] cmu [dot] edu</p>
     <p> <a href="https://czhs.github.io/"> archive</a></p>
     <!-- I should eventually link my socials, books, projects, and writing -->
