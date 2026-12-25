@@ -22,8 +22,14 @@
       margin: 0 auto;
     }
     .left{
-      place-content: center;
-      margin: 0 auto;
+      display : grid;
+      /* place-content: center; */
+      padding:20px;
+      justify-self: right;
+      align-self: center;
+      box-sizing: border-box;
+      grid-template-columns: auto auto;
+      text-align: right;
     }
     .center{
         align-self: center;
@@ -31,10 +37,39 @@
     }
     .right{
       display : grid;
-      place-content: center;
-      margin: 0 auto;
-      gap: 40px;
+      /* place-content: center; */
+      padding:20px;
+      justify-self: left;
+      align-self: center;
+      box-sizing: border-box;
       grid-template-columns: auto auto;
+    }
+    @media (max-width: 700px) {
+      body{
+        /* we want 
+        CENTER
+        left right
+        so we let center take up two grids via span 2
+        */
+        grid-template-columns: 1fr 1fr;
+        display : grid; 
+        padding: 40px;
+        /* border box makes it so that padding comes in from edge, not pushing edge out from screen */
+        box-sizing: border-box;
+        .center{
+          order: -2;
+          /*  */
+          grid-column: span 2;
+        }
+        .right{
+          justify-self: center;
+          text-align:center;
+        }
+        .left{
+          justify-self: center;
+          text-align:center;
+        }
+      }
     }
 
   </style>
