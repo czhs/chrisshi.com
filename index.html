@@ -6,7 +6,8 @@
     <title>Chris Shi</title>
     <style>
     img {
-        width : 400px; 
+        /* be as wide as the box im in, in this case center */
+        width : 100%; 
     }
     /* margin 0 auto means 0
     margin on top and bottom, the auto splits
@@ -33,8 +34,9 @@
       text-align: right;
     }
     .center{
-        width: 400px;
-        align-self: cetner;
+        width : 100%; 
+        max-width: 400px;
+        align-self: center;
         justify-self: center;
     }
     .right{
@@ -55,7 +57,7 @@
         */
         grid-template-columns: 1fr 1fr;
         display : grid; 
-        padding: 40px;
+        padding: 20px;
         /* border box makes it so that padding comes in from edge, not pushing edge out from screen */
         box-sizing: border-box;
         .center{
@@ -64,10 +66,12 @@
           grid-column: span 2;
         }
         .right{
+          padding-top: 5px;
           justify-self: center;
           text-align:center;
         }
         .left{
+          padding-top: 5px;
           justify-self: center;
           text-align:center;
         }
@@ -102,15 +106,18 @@
 
         <p>Contact: chrisshi [at] andrew [dot] cmu [dot] edu</p>
 
-        <p><a href="https://ring-world.github.io"> ringworld</a>: Work what
-          you love. Cowork on anything but what you have to do (e.g. school if
-          you are student or work if you have a job), Sundays 2-5pm</p>
+        <p><a href="https://ring-world.github.io"> ringworld</a>: Cowork on
+          anything you aren't obligated to do (i.e. no school work if you're a
+          student, no job work if you're employed), Sundays 2-5pm @CIC 1203</p>
         <p><a href="https://mlnclub.github.io/"> MLn Club</a>: a weekly ML
           reading group in Pittsburgh. Currently on hiatus; looking for a new
           host!</p>
         <!-- div creates a box inside body, they can be labeled as a class
     they are invisible until we style it. we do this with .name -->
-        <p><a href="https://czhs.github.io/"> website archive</a>  •  <a href="https://xkcd.com/3338/"> xkcd 3338</a>  •  <a href="https://www.anilada.com/notes/godel-letter.pdf"> Godel's letter to Von Neumann</a></p>
+        <p><a href="https://czhs.github.io/"> website archive</a> • <a
+            href="https://xkcd.com/3338/"> xkcd 3338</a> • <a
+            href="https://www.anilada.com/notes/godel-letter.pdf"> Godel's
+            letter to Von Neumann</a></p>
       </div>
       <div class="right">
         <div class="pagelinks">
